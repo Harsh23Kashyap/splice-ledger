@@ -1,0 +1,31 @@
+{
+  "scope": "First frozen protocol/implementation/cohorts, saved fits/endpoints, independent checks. No seal rewrite authorized by later UI work.",
+  "files": {
+    "PROTOCOL.md": "f31fd0840c723f641777a06b096adada1caef10e9422b116f46032805f7cf1b9",
+    "requirements-lock.txt": "13000c3ff450b31e163c3a539babc982c354df6e1a0c78c187db257f2407bce8",
+    "INPUT_METADATA.json": "d37842bd27fd4c8b4a86eabc446e9e17faff84166523f47e7ff6d2ef6726fba0",
+    "scripts/check_preflight.py": "bccbfb1d1b27a0501f6e8ed17a902153d5e2dd2d79035743bb6549fe1d6b7191",
+    "scripts/check_results.py": "cceb1e13a163f8291445bf6391b389fd650f2e44fed9de32cd2a7898297b9924",
+    "scripts/check_uncertainty.py": "ca2521015fdef81f7615d9593a72716791746d8fe3812afae516f1ddeb7cc370",
+    "scripts/study.py": "46c35685653cc7a19412e72ec8fea988fe1e01432c045082f7c6a8f91e61b7b8",
+    "cohort/fas.jsonl.gz": "6e615f76919ef1d022bcae808c455b47e9be48e77ef69348b32171e5ae649d72",
+    "cohort/liao.jsonl.gz": "49ff9bed118947dfdcdc73616bdab086897cfcef1c38a564c65403e8ff3e0363",
+    "cohort/manifest.json": "f2d4393c540368150cd5b763e766a0d44f05d3b74ffbc71b1ae8c0581ea42c67",
+    "cohort/mfass.jsonl.gz": "140a4fd25c37e2f7ec4b83742a32c8f05b7f9dd0e618f4b4d592d1fa2d992b01",
+    "cohort/preflight.json": "18b2a80f8fb1d6186b840922dff6d939e668e60f963384a34f3dd4c84d111920",
+    "analysis/COMPLETE.json": "9c1e6958974c9f98ba5e0184829f5924254fe81fe35117f6ac26d04a132f2e56",
+    "analysis/environment.json": "b58457a4a87eb04875c90eb362351247c5b2482d159703afaff54db99eaa0bb0",
+    "analysis/fas-models.json": "c07a162b1bdf4a85e55cdc4f9e331abf56482261096aff4d7223977df4507021",
+    "analysis/fas-predictions.npz": "0bd5a131923b4cfc69a6a985fa14019a3f340a131f801543324f012b1923f3b8",
+    "analysis/fas-summary.json": "cb9580838c5c63f77c01b3c49f1f2ad572730ff5a1b3266cfdca5b1c56ab6a9d",
+    "analysis/liao-models.json": "2ff61dfc13a1d24635012ad6ebd24af3ac6f9d0e320626bd66299effb054dba9",
+    "analysis/liao-predictions.npz": "67ebe25136aa609e533df0caf50e710fa97b7410e19b510acbf5a9f5d6a9c9d2",
+    "analysis/liao-summary.json": "0cf6a9e34e8aa38ecc6e0261db6e771f148da178525638602818eef99c3b372c",
+    "analysis/mfass-models.json": "d2aa813195eebf6a04a76aa2eadc089a5fbeeaa2f9dca89d9be9470d9b08405e",
+    "analysis/mfass-predictions.npz": "928f96f308568e33abee0d8782bac5f16083360263035d0dd3e49f3dae48c207",
+    "analysis/mfass-summary.json": "715650cd049c96ed92ce71d551a4cd0537c77d08ea9ff507095a5a9534ac5928",
+    "analysis/results.json": "be151af0c687cf896c1985fb1765f38fd803dc3d47b9dda367121fa0f8c9bb0c",
+    "independent-check.json": "49a6ad6dd2d7650a0018106e139dcd052a77e532428905f3fe1178947a57d5de",
+    "uncertainty-check.json": "89141ef34123b84f544e7e4092c2640b3c2cfc0aee523657d85a8febcd86af60"
+  }
+}

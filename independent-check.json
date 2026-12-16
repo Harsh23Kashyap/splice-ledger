@@ -1,0 +1,36 @@
+{
+  "pass": true,
+  "scope": "All saved predictions/feature reconstruction/Ridge normal equations/metrics/counts and first output hashes. Bootstrap and PAVA training remain separate checks.",
+  "assays": {
+    "liao": {
+      "units": 239772,
+      "test_units": 47792,
+      "max_prediction_discrepancy": 4.4998726966838376e-15,
+      "all_features_and_saved_predictions_checked": true,
+      "ridge_independent_normal_equations": true,
+      "metrics_and_paired_counts_checked": true,
+      "bootstrap_independently_replayed": false,
+      "isotonic_training_PAVA_independently_reimplemented": false
+    },
+    "fas": {
+      "units": 5976,
+      "test_units": 1276,
+      "max_prediction_discrepancy": 2.498001805406602e-16,
+      "all_features_and_saved_predictions_checked": true,
+      "ridge_independent_normal_equations": true,
+      "metrics_and_paired_counts_checked": true,
+      "bootstrap_independently_replayed": false,
+      "isotonic_training_PAVA_independently_reimplemented": false
+    },
+    "mfass": {
+      "units": 16464,
+      "test_units": 3348,
+      "max_prediction_discrepancy": 3.9968028886505635e-15,
+      "all_features_and_saved_predictions_checked": true,
+      "ridge_independent_normal_equations": true,
+      "metrics_and_paired_counts_checked": true,
+      "bootstrap_independently_replayed": false,
+      "isotonic_training_PAVA_independently_reimplemented": false
+    }
+  }
+}

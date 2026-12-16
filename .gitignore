@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+_site/
+sources/upstream/data/
+*.log
+qa/

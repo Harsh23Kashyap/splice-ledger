@@ -1,0 +1,3 @@
+# MFASS annotation interpretation
+
+The released ensembl_id field contains ENSE exon identifiers. It was incorrectly called a gene identifier in the prospective protocol and internal historical genes key. The implementation groups the literal released field and also joins identical sequences. Those operations and all saved scientific outputs remain unchanged. Interpret the grouping and equal-group intervals as exon/sequence groups; gene-disjoint generalization is not established. Correlation among distinct exons of the same gene is not fully controlled by this split or bootstrap. Public presentation and findings use the corrected interpretation; frozen protocol/code retain the original wording with this explicit erratum.

@@ -1,0 +1,14 @@
+{
+  "scope": "Fresh public repository, no private execution history. All26 original scientific seals copied exactly.",
+  "private_head": "9a7c618",
+  "included_original_scientific_files": 26,
+  "excluded": [
+    "private faculty intake/contact records",
+    "private outreach draft and notes",
+    "private git history",
+    "source PDFs/figures",
+    "raw multimodel CSVs",
+    "private QA and exported review notes"
+  ],
+  "runtime_builder": "scripts/build_site.py"
+}

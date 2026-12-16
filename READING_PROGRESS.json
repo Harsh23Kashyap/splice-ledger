@@ -1,0 +1,34 @@
+{
+  "main_pdf_pages": 17,
+  "main_extracted_text_lines": 884,
+  "main_read_to_eof": true,
+  "main_visual_pages": [
+    5,
+    7
+  ],
+  "supplement_pdf_pages": 13,
+  "supplement_text_lines": 105,
+  "supplement_text_read_to_eof": true,
+  "supplement_visual_pages": [
+    12
+  ],
+  "other_figures_and_referenced_literature_not_fully_reviewed": true,
+  "sources": {
+    "paper.pdf": {
+      "bytes": 2761884,
+      "sha256": "c2fdc3bf041a8d33fd15c593f5f48ef6fdbc39c0dd5b45b0a92c2603bea3fd1e"
+    },
+    "paper.txt": {
+      "bytes": 76487,
+      "sha256": "25c335113348b12327c4ca885fd6b699c0489fb256073a8a915e4544d12cdadd"
+    },
+    "supplement.pdf": {
+      "bytes": 26194689,
+      "sha256": "c02a19097e8bc82d91a5b9f98025fac690fdb43b10d8ddf3623ad96ab8a3d3d4"
+    },
+    "supplement.txt": {
+      "bytes": 9994,
+      "sha256": "c37133aba33125532516b33353c9a5348c3658504a0cfd5e628c640d5a9490e9"
+    }
+  }
+}

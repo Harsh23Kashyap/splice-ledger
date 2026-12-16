@@ -1,0 +1,44 @@
+{
+  "upstream_commit": "97e60f29939f175905df6f8ac0dd967105931799",
+  "assays": {
+    "liao": {
+      "input_rows": 239772,
+      "exclusions": {},
+      "units": 239772,
+      "groups": 239772,
+      "split": {
+        "A": 144346,
+        "B": 47634,
+        "C": 47792
+      },
+      "cohort_sha256": "49ff9bed118947dfdcdc73616bdab086897cfcef1c38a564c65403e8ff3e0363"
+    },
+    "fas": {
+      "input_rows": 5976,
+      "exclusions": {},
+      "units": 5976,
+      "groups": 5976,
+      "split": {
+        "A": 3529,
+        "B": 1171,
+        "C": 1276
+      },
+      "cohort_sha256": "6e615f76919ef1d022bcae808c455b47e9be48e77ef69348b32171e5ae649d72"
+    },
+    "mfass": {
+      "input_rows": 31031,
+      "exclusions": {
+        "author_filter": 14562
+      },
+      "units": 16464,
+      "groups": 2334,
+      "split": {
+        "B": 3461,
+        "A": 9655,
+        "C": 3348
+      },
+      "cohort_sha256": "140a4fd25c37e2f7ec4b83742a32c8f05b7f9dd0e618f4b4d592d1fa2d992b01"
+    }
+  },
+  "scope": "Frozen cohort/split; no fitted outcomes."
+}

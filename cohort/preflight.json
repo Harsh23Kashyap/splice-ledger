@@ -1,0 +1,33 @@
+{
+  "pass": true,
+  "feature_fixtures": 3,
+  "assays": {
+    "liao": {
+      "units": 239772,
+      "groups": 239772,
+      "genes": 0,
+      "groups_disjoint": true,
+      "sequences_unique": true,
+      "source_rows_unique": true,
+      "all_feature_checks": true
+    },
+    "fas": {
+      "units": 5976,
+      "groups": 5976,
+      "genes": 0,
+      "groups_disjoint": true,
+      "sequences_unique": true,
+      "source_rows_unique": true,
+      "all_feature_checks": true
+    },
+    "mfass": {
+      "units": 16464,
+      "groups": 2334,
+      "genes": 2339,
+      "groups_disjoint": true,
+      "sequences_unique": true,
+      "source_rows_unique": true,
+      "all_feature_checks": true
+    }
+  }
+}

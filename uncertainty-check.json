@@ -1,0 +1,21 @@
+{
+  "pass": true,
+  "scope": "Independent weighted PAVA fits and one-replicate-at-a-time seeded paired bootstrap; fixed data/fit uncertainty only.",
+  "assays": {
+    "liao": {
+      "isotonic_A_pava_max_difference": 2.220446049250313e-16,
+      "isotonic_AB_pava_max_difference": 2.220446049250313e-16,
+      "all_registered_bootstrap_intervals_replayed": true
+    },
+    "fas": {
+      "isotonic_A_pava_max_difference": 1.1102230246251565e-16,
+      "isotonic_AB_pava_max_difference": 2.220446049250313e-16,
+      "all_registered_bootstrap_intervals_replayed": true
+    },
+    "mfass": {
+      "isotonic_A_pava_max_difference": 2.220446049250313e-16,
+      "isotonic_AB_pava_max_difference": 2.220446049250313e-16,
+      "all_registered_bootstrap_intervals_replayed": true
+    }
+  }
+}

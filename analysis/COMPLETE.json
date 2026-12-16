@@ -1,0 +1,21 @@
+{
+  "assays": [
+    "liao",
+    "fas",
+    "mfass"
+  ],
+  "scope": "All fixed fits and held-out endpoints saved. Not independently validated yet.",
+  "files": {
+    "liao-summary.json": "0cf6a9e34e8aa38ecc6e0261db6e771f148da178525638602818eef99c3b372c",
+    "mfass-models.json": "d2aa813195eebf6a04a76aa2eadc089a5fbeeaa2f9dca89d9be9470d9b08405e",
+    "fas-summary.json": "cb9580838c5c63f77c01b3c49f1f2ad572730ff5a1b3266cfdca5b1c56ab6a9d",
+    "mfass-predictions.npz": "928f96f308568e33abee0d8782bac5f16083360263035d0dd3e49f3dae48c207",
+    "liao-predictions.npz": "67ebe25136aa609e533df0caf50e710fa97b7410e19b510acbf5a9f5d6a9c9d2",
+    "mfass-summary.json": "715650cd049c96ed92ce71d551a4cd0537c77d08ea9ff507095a5a9534ac5928",
+    "results.json": "be151af0c687cf896c1985fb1765f38fd803dc3d47b9dda367121fa0f8c9bb0c",
+    "liao-models.json": "2ff61dfc13a1d24635012ad6ebd24af3ac6f9d0e320626bd66299effb054dba9",
+    "fas-models.json": "c07a162b1bdf4a85e55cdc4f9e331abf56482261096aff4d7223977df4507021",
+    "fas-predictions.npz": "0bd5a131923b4cfc69a6a985fa14019a3f340a131f801543324f012b1923f3b8",
+    "environment.json": "b58457a4a87eb04875c90eb362351247c5b2482d159703afaff54db99eaa0bb0"
+  }
+}
